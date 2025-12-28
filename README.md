@@ -59,9 +59,7 @@ sh run_exp.sh
 
 ---
 
-## Notes and Suggestions
-
-## Notes and Suggestions
+## Keys Notes and Discussions
 
 - Considering big and sparse graphs can get numerically messy, we mostly use a rule-based Chebyshev approximation for the graph spectral transform. For smaller user/item graphs, we also provide a full decomposition reference implementation. The key point is **if the spectral decomposition or rescaling is even a bit off, performance can drop fast.**
 
